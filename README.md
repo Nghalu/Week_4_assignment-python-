@@ -6,5 +6,4 @@ Modifies the content (in this example, text is converted to uppercase).
 Writes the modified content to a new file prefixed with modified_.
 ## Handles common errors:
 - File not found 
-- Permission denied 
-- Other unexpected errors 
+
